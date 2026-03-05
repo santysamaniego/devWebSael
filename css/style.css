@@ -245,6 +245,11 @@
     overflow: hidden;
 }
 
+.service-img:hover {
+    transform: scale(1.1);
+    transition: .2s;
+}
+
 .service-item .service-img {
     position: relative;
     display: inline-block;
@@ -252,7 +257,6 @@
 
 .service-item .service-img::before {
     position: absolute;
-    content: "";
     width: calc(100% - 12rem);
     height: calc(100% - 12rem);
     top: 50%;
